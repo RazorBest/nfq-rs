@@ -105,7 +105,7 @@ pub struct Message {
     hdr: NfqNlMsgPacketHdr,
     // conntrack data
     ct: Option<Conntrack>,
-    payload: BytesMut,
+    pub payload: BytesMut,
     payload_state: PayloadState,
     verdict: Verdict,
 }
